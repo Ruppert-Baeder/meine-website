@@ -2,6 +2,33 @@
   "ok": true,
   "articles": [
     {
+      "title": "VdZ wählt neues Präsidium: Michael Scheller wird Präsident",
+      "excerpt": "Michael Hilpert als Vizepräsident bestätigt, neue Vertreter ins Gremium gewählt",
+      "link": "https://www.shk-journal.de//news/vdz-waehlt-neues-praesidium-michael-scheller-wird-praesident.html",
+      "date": 1795823400,
+      "dateStr": "28. Nov. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "Achim Laubenthal verlässt den DG Haustechnik und blickt auf neue berufliche Perspektiven",
+      "excerpt": "Der Vorstand des DG Haustechnik stellt seine Geschäftsstelle personell neu auf. Wie bereits...",
+      "link": "https://www.shk-journal.de//news/default-4b7515e9c7.html",
+      "date": 1795822980,
+      "dateStr": "28. Nov. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "DIW-Konjunkturbarometer rutscht im November knapp unter die 100-Punkte-Marke",
+      "excerpt": "Das Konjunkturbarometer des Deutschen Instituts für Wirtschaftsforschung (DIW Berlin) gibt im...",
+      "link": "https://www.shk-journal.de//news/diw-konjunkturbarometer-rutscht-im-november-knapp-unter-die-100-punkte-marke.html",
+      "date": 1795812720,
+      "dateStr": "27. Nov. 2026",
+      "source": "SHK Journal",
+      "category": "Smart Home"
+    },
+    {
       "title": "HSK: Neue glasfaserverstärkte Duschwanne mit recyceltem Kern",
       "excerpt": "Apunto ProLight: Ein Leichtgewicht für jede Einbausituation",
       "link": "https://www.shk-journal.de//news/hsk-neue-glasfaserverstaerkte-duschwanne-mit-recyceltem-kern.html",
@@ -153,33 +180,6 @@
       "dateStr": "27. Nov. 2026",
       "source": "SHK Journal",
       "category": "Heizung"
-    },
-    {
-      "title": "WW PERSONAL sucht Gebietsverkaufsleiter (m/w/d) SHK / Elektro – dezentrale Warmwasserversorgung  Ausführungsort: Großraum Leipzig  Referenz-Nr.: 1436  Mobiles Arbeiten: Ja",
-      "excerpt": "Unser Auftraggeber ist ein erfolgreicher, inhabergeführter deutscher Hersteller und einer der...",
-      "link": "https://www.shk-journal.de//news/ww-personal-sucht-gebietsverkaufsleiter-mwd-shk-elektro-dezentrale-warmwasserversorgung-ausfuehrungsort-grossraum-leipzig-referenz-nr-1436-mobiles-arbeiten-ja-2.html",
-      "date": 1795809360,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Perma-trade Wassertechnik hat für jede Anforderung die passende Filterlösung parat",
-      "excerpt": "Filtern bis ins Feinste",
-      "link": "https://www.shk-journal.de//news/perma-trade-wassertechnik-hat-fuer-jede-anforderung-die-passende-filterloesung-parat.html",
-      "date": 1795809240,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "MILWAUKEE®: Leiser arbeiten bei hoher Leistung",
-      "excerpt": "Neuer FUEL M18 Akku-Schlagschrauber mit hydraulischem Schlagwerk für professionelle Anwendungen in...",
-      "link": "https://www.shk-journal.de//news/milwaukeer-leiser-arbeiten-bei-hoher-leistung-2.html",
-      "date": 1795809000,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
     },
     {
       "title": "VdZ wählt Michael Scheller zum Präsidenten",
@@ -362,5 +362,5 @@
       "category": "Heizung"
     }
   ],
-  "fetched": 1795789863
+  "fetched": 1795873627
 }
