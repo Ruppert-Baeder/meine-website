@@ -2,6 +2,24 @@
   "ok": true,
   "articles": [
     {
+      "title": "DG Haustechnik: Mitgliedsunternehmen geben Konjunkturprognose ab",
+      "excerpt": "Vorsichtiger Optimismus für 2027",
+      "link": "https://www.shk-journal.de//news/default-352eb1527d.html",
+      "date": 1795909620,
+      "dateStr": "29. Nov. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "VDMA Sanitärtechnik und -design wählt Cyril Stutz in den Vorstand",
+      "excerpt": "Geberit Deutschland-Geschäftsführer Cyril Stutz übernimmt Vorstandsressort Messen - Aktuelle...",
+      "link": "https://www.shk-journal.de//news/vdma-sanitaertechnik-und-design-waehlt-cyril-stutz-in-den-vorstand.html",
+      "date": 1795907760,
+      "dateStr": "29. Nov. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
       "title": "VdZ wählt neues Präsidium: Michael Scheller wird Präsident",
       "excerpt": "Michael Hilpert als Vizepräsident bestätigt, neue Vertreter ins Gremium gewählt",
       "link": "https://www.shk-journal.de//news/vdz-waehlt-neues-praesidium-michael-scheller-wird-praesident.html",
@@ -162,24 +180,6 @@
       "dateStr": "27. Nov. 2026",
       "source": "SHK Journal",
       "category": "Aktuell"
-    },
-    {
-      "title": "Fröling: HYGIENE-SCHICHTSPEICHER H2 / HYGIENE-SOLARSCHICHT-SPEICHER H3",
-      "excerpt": "Beim Fröling H2 und H3 erhalten Sie Schichtspeicher und Warmwasserspei­cher in einem Produkt.",
-      "link": "https://www.shk-journal.de//news/froeling-hygiene-schichtspeicher-h2-hygiene-solarschicht-speicher-h3-4.html",
-      "date": 1795809420,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "autarc präsentiert erweiterte PV-Planung auf der Sustainable Solutions Düsseldorf 2026",
-      "excerpt": "Die autarc GmbH präsentiert am 2. und 3. Dezember auf der Sustainable Solutions Düsseldorf 2026,...",
-      "link": "https://www.shk-journal.de//news/default-0d18503e90-4.html",
-      "date": 1795809420,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
     },
     {
       "title": "VdZ wählt Michael Scheller zum Präsidenten",
@@ -362,5 +362,5 @@
       "category": "Heizung"
     }
   ],
-  "fetched": 1795873627
+  "fetched": 1795960449
 }
