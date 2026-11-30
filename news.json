@@ -2,184 +2,40 @@
   "ok": true,
   "articles": [
     {
-      "title": "DG Haustechnik: Mitgliedsunternehmen geben Konjunkturprognose ab",
-      "excerpt": "Vorsichtiger Optimismus für 2027",
-      "link": "https://www.shk-journal.de//news/default-352eb1527d.html",
-      "date": 1795909620,
-      "dateStr": "29. Nov. 2026",
-      "source": "SHK Journal",
+      "title": "Normgerechte Heizungsbefüllung",
+      "excerpt": "Beim Befüllen oder Nachfüllen einer Heizungsanlage wird auf die Trinkwasserleitung zugegriffen. Dabei ist Vorsicht geboten: Das Heizungswasser darf nicht in das Trinkwassernetz gelangen. Denn Heizungswasser wird mindeste",
+      "link": "https://www.sbz-online.de/trinkwasserhygiene/normgerechte-heizungsbefuellung",
+      "date": 1796022697,
+      "dateStr": "30. Nov. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Bundesfachschule: Navigator zum Kältemittel-Zertifikat",
+      "excerpt": "Ein neues Online-Tool der Bundesfachschule Kälte-Klima-Technik zeigt, welches Personenzertifikat für Kältemittel nötig ist. Eine Themenseite erläutert die neuen Vorgaben.",
+      "link": "https://www.sbz-online.de/meldungen/digitale-tools-bundesfachschule-navigator-zum-kaeltemittel-zertifikat",
+      "date": 1796007608,
+      "dateStr": "30. Nov. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Geberit Duofix System kombiniert Statik und Installation",
+      "excerpt": "Das Geberit Duofix System bietet eine geprüfte Lösung für komplette Sanitärwände, die Tragkonstruktion und Installation harmonisch zusammenführt. Damit entfallen aufwendige Schnittstellen zwischen TGA-Planung und Trocken",
+      "link": "https://www.sbz-online.de/meldungen/installation-geberit-duofix-system-kombiniert-statik-und-installation",
+      "date": 1796007607,
+      "dateStr": "30. Nov. 2026",
+      "source": "SBZ Monteur",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Pulson bietet Ersatzteile und Austauschlösungen für Fremdfabrikate",
+      "excerpt": "Die Pulson GmbH unterstützt SHK-Fachhandwerker und Anlagenbetreiber bei der Instandhaltung und Modernisierung von Wohnungsstationen verschiedener Hersteller. Ersatzteile und Austauschstationen sind teils kurzfristig verf",
+      "link": "https://www.sbz-online.de/meldungen/wohnungsstation-pulson-bietet-ersatzteile-und-austauschloesungen-fuer-fremdfabrikate",
+      "date": 1796007606,
+      "dateStr": "30. Nov. 2026",
+      "source": "SBZ Monteur",
       "category": "Branche"
-    },
-    {
-      "title": "VDMA Sanitärtechnik und -design wählt Cyril Stutz in den Vorstand",
-      "excerpt": "Geberit Deutschland-Geschäftsführer Cyril Stutz übernimmt Vorstandsressort Messen - Aktuelle...",
-      "link": "https://www.shk-journal.de//news/vdma-sanitaertechnik-und-design-waehlt-cyril-stutz-in-den-vorstand.html",
-      "date": 1795907760,
-      "dateStr": "29. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "VdZ wählt neues Präsidium: Michael Scheller wird Präsident",
-      "excerpt": "Michael Hilpert als Vizepräsident bestätigt, neue Vertreter ins Gremium gewählt",
-      "link": "https://www.shk-journal.de//news/vdz-waehlt-neues-praesidium-michael-scheller-wird-praesident.html",
-      "date": 1795823400,
-      "dateStr": "28. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Achim Laubenthal verlässt den DG Haustechnik und blickt auf neue berufliche Perspektiven",
-      "excerpt": "Der Vorstand des DG Haustechnik stellt seine Geschäftsstelle personell neu auf. Wie bereits...",
-      "link": "https://www.shk-journal.de//news/default-4b7515e9c7.html",
-      "date": 1795822980,
-      "dateStr": "28. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "DIW-Konjunkturbarometer rutscht im November knapp unter die 100-Punkte-Marke",
-      "excerpt": "Das Konjunkturbarometer des Deutschen Instituts für Wirtschaftsforschung (DIW Berlin) gibt im...",
-      "link": "https://www.shk-journal.de//news/diw-konjunkturbarometer-rutscht-im-november-knapp-unter-die-100-punkte-marke.html",
-      "date": 1795812720,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Smart Home"
-    },
-    {
-      "title": "HSK: Neue glasfaserverstärkte Duschwanne mit recyceltem Kern",
-      "excerpt": "Apunto ProLight: Ein Leichtgewicht für jede Einbausituation",
-      "link": "https://www.shk-journal.de//news/hsk-neue-glasfaserverstaerkte-duschwanne-mit-recyceltem-kern.html",
-      "date": 1795811400,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "i.GLUESYSTEMS: Silikon oder Hybrid-Dichtstoff? Die Fuge gibt den Ausschlag",
-      "excerpt": "Bei einer Sanierung trifft eine neue Wandverkleidung auf ein beschichtetes Metallprofil. Wenige...",
-      "link": "https://www.shk-journal.de//news/silikon-oder-hybrid-dichtstoff-die-fuge-gibt-den-ausschlag.html",
-      "date": 1795811340,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "GARANT Bad + Haus CONNECT 2026: Erfolgreicher Auftakt für neues Format",
-      "excerpt": "Aussteller, Impulse, Begegnungen",
-      "link": "https://www.shk-journal.de//news/garant-bad-haus-connect-2026-erfolgreicher-auftakt-fuer-neues-format.html",
-      "date": 1795811280,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Artweger: JOICE Walk In +  für doppelten Komfort in der Badreonvierung",
-      "excerpt": "JOICE vereint modernes Design mit maximaler Flexibilität: Die bodenebene Walk-in-Dusche lässt sich...",
-      "link": "https://www.shk-journal.de//news/joice-walk-in-fuer-doppelten-komfort-in-der-badreonvierung.html",
-      "date": 1795811220,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "HARGASSNER: JETZT SCHON AN DEN SOMMER DENKEN!",
-      "excerpt": "Mit der richtigen Ausstattung wird die Heizung zum Ganzjahres-System",
-      "link": "https://www.shk-journal.de//news/default-522011a6bc.html",
-      "date": 1795811160,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Drei Tage GET NORD 2026: DELTAMESS blickt auf spannende Begegnungen und persönliche Gespräche zurück",
-      "excerpt": "Vom 19. bis 21. November 2026 war DELTAMESS auf der GET NORD in Hamburg vertreten. Drei Messetage...",
-      "link": "https://www.shk-journal.de//news/drei-tage-get-nord-2026-deltamess-blickt-auf-spannende-begegnungen-und-persoenliche-gespraeche-zurueck.html",
-      "date": 1795811100,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Branche"
-    },
-    {
-      "title": "DOYMA ist Most Innovative Brand 2026.",
-      "excerpt": "Der PLUS X AWARD zeichnet DOYMA als „Most Innovative Brand 2026“ in der Kategorie...",
-      "link": "https://www.shk-journal.de//news/doyma-ist-most-innovative-brand-2026.html",
-      "date": 1795811040,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Salm und Salm Plus von Schröder Wannentechnik: Vorwandbadewannen in schlichtem Design",
-      "excerpt": "Mit den Modellen Salm und Salm Plus bietet Schröder Wannentechnik zwei Vorwandbadewannen, die...",
-      "link": "https://www.shk-journal.de//news/salm-und-salm-plus-von-schroeder-wannentechnik-vorwandbadewannen-in-schlichtem-design.html",
-      "date": 1795810980,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "GEO: Teilsanierung mit den maw Paneelen - modernes Design und einfache Montage",
-      "excerpt": "Die Aluminium-Verbundplatten der GEO Fachhandelsmarke maw ermöglichen eine Montage in Rekordzeit....",
-      "link": "https://www.shk-journal.de//news/geo-teilsanierung-mit-den-maw-paneelen-modernes-design-und-einfache-montage-8-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1.html",
-      "date": 1795810920,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Radaway Duschkabinen: Wir stellen ein!",
-      "excerpt": "Die Radaway GmbH ist seit über zehn Jahren Spezialist für hochwertige Duschkabinen aus Echtglas....",
-      "link": "https://www.shk-journal.de//news/radaway-duschkabinen-wir-stellen-ein-2.html",
-      "date": 1795810680,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Rohrrino: Händlerrabatt!",
-      "excerpt": "„Dein persönlicher Rabattsatz!",
-      "link": "https://www.shk-journal.de//news/rohrrino-haendlerrabatt.html",
-      "date": 1795809540,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "acquabella: Kleines Bad, große Wirkung - Welche Badewannenform passt zum Grundriss?",
-      "excerpt": "Rund, kompakt oder wandnah: Die richtige Form kann dabei helfen, auch begrenzte Badezimmerflächen...",
-      "link": "https://www.shk-journal.de//news/kleines-bad-grosse-wirkung-welche-badewannenform-passt-zum-grundriss.html",
-      "date": 1795809540,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "Den eigenen Betrieb per Sprachnachricht steuern?",
-      "excerpt": "Sie sind unterwegs und Ihnen fällt etwas ein, das ein Mitarbeiter noch erledigen müsste.",
-      "link": "https://www.shk-journal.de//news/den-eigenen-betrieb-per-sprachnachricht-steuern.html",
-      "date": 1795809540,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Branche"
-    },
-    {
-      "title": "Ölbrennerdüsen gesucht? Vielleicht fehlt Ihnen noch der richtige Großhandel.",
-      "excerpt": "Große Auswahl. Hohe Verfügbarkeit. Preise, die sich für Ihren Betrieb rechnen.",
-      "link": "https://www.shk-journal.de//news/oelbrennerduesen-gesucht-vielleicht-fehlt-ihnen-noch-der-richtige-grosshandel.html",
-      "date": 1795809540,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Vierfach ausgezeichnet: VIGOUR gewinnt German Design Award 2027",
-      "excerpt": "Große Freude bei VIGOUR: Gleich vier Produkte des Herstellers wurden mit dem renom¬mierten German...",
-      "link": "https://www.shk-journal.de//news/vierfach-ausgezeichnet-vigour-gewinnt-german-design-award-2027.html",
-      "date": 1795809480,
-      "dateStr": "27. Nov. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
     },
     {
       "title": "VdZ wählt Michael Scheller zum Präsidenten",
@@ -324,43 +180,7 @@
       "dateStr": "23. Nov. 2026",
       "source": "SBZ Monteur",
       "category": "Heizung"
-    },
-    {
-      "title": "Diese 5 Punkte zur technischen Dämmung sollten Sie kennen",
-      "excerpt": "Die technische Dämmung senkt Energieverluste und schützt Anlagen. Dennoch wird sie nicht immer durchgeführt. Die Mesch Isolierung & Brandschutz GmbH benennt fünf Punkte rund um die Dämmung von Armaturen.",
-      "link": "https://www.sbz-online.de/meldungen/technische-daemmung-diese-5-punkte-zur-technischen-daemmung-sollten-sie-kennen",
-      "date": 1795402808,
-      "dateStr": "23. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Azubis im Handwerk: Bezahlung und Weiterbildung besonders wichtig",
-      "excerpt": "90 % der 418 befragten Auszubildenden sind froh, sich für das Handwerk entschieden zu haben, 88 % wollen nach dem Abschluss bleiben. Als besonders wichtig gelten eine gute Bezahlung und Weiterbildungsmöglichkeiten.",
-      "link": "https://www.sbz-online.de/meldungen/umfragen-azubis-im-handwerk-bezahlung-und-weiterbildung-besonders-wichtig",
-      "date": 1795402808,
-      "dateStr": "23. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Caleffi: Eigene Fertigung, größere Projekte in Deutschland",
-      "excerpt": "Caleffi fertigt Armaturen mit hoher Fertigungstiefe in Norditalien und will in Deutschland künftig größere Bauvorhaben sowie Systemlösungen für Trinkwasserhygiene und Heizungswasser stärker adressieren.",
-      "link": "https://www.sbz-online.de/meldungen/shk-hersteller-caleffi-eigene-fertigung-groessere-projekte-deutschland",
-      "date": 1795402807,
-      "dateStr": "23. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "SHK+E Essen 2028: Nachmittagskonzept und flexibles Preismodell",
-      "excerpt": "Die SHK+E Essen 2028 führt ein neues Nachmittagskonzept ein, das den fachlichen Austausch bis Messeschluss stärken soll. Ein flexibles Preismodell ermöglicht Ausstellern eine frühzeitige und kosteneffiziente Planung.",
-      "link": "https://www.sbz-online.de/meldungen/21-bis-24-maerz-2028-messe-essen-shke-essen-2028-nachmittagskonzept-und-flexibles",
-      "date": 1795402806,
-      "dateStr": "23. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
     }
   ],
-  "fetched": 1795960449
+  "fetched": 1796055955
 }
