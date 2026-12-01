@@ -2,6 +2,42 @@
   "ok": true,
   "articles": [
     {
+      "title": "Materialmangel: SHK-Handwerk fordert fairen Umgang mit Betrieben",
+      "excerpt": "Lieferengpässe bei Wärme­pumpen, Spei­chern und Klima­ge­räten: Das SHK-Hand­werk fordert eine faire Belie­ferung strikt nach Bestell­eingang.",
+      "link": "https://www.sbz-online.de/meldungen/lieferengpaesse-materialmangel-shk-handwerk-fordert-fairen-umgang-mit-betrieben",
+      "date": 1796123096,
+      "dateStr": "1. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "5 Tipps für den Start in die Selbstständigkeit",
+      "excerpt": "Über 150 Interessierte informierten sich beim Gründertag in Stuttgart über den Weg in die Selbstständigkeit. Die Kammern werben auch für Betriebsübernahmen.",
+      "link": "https://www.sbz-online.de/meldungen/nachwuchsunternehmerinnen-5-tipps-fuer-den-start-die-selbststaendigkeit",
+      "date": 1796118023,
+      "dateStr": "1. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Branche"
+    },
+    {
+      "title": "Garant Bad + Haus verbindet Messe und Kongress in neuem Format",
+      "excerpt": "Der SHK-Verband Garant Bad + Haus hat in Köln erstmals Lieferantenmesse und Fachkongress an einem Tag kombiniert. Rund 40 Aussteller und ca. 250 Teilnehmende kamen ins Stadion.",
+      "link": "https://www.sbz-online.de/meldungen/shk-branchentreff-garant-bad-haus-verbindet-messe-und-kongress-neuem-format",
+      "date": 1796094006,
+      "dateStr": "1. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Personelle Veränderungen in der SHK-Branche",
+      "excerpt": "Neue Positionen bei Wildeboer Bauteile und beim VDMA Sanitärtechnik und -design sowie ein Abschied beim DG Haustechnik.",
+      "link": "https://www.sbz-online.de/meldungen/personalien-personelle-veraenderungen-der-shk-branche-38",
+      "date": 1796094005,
+      "dateStr": "1. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Sanitär"
+    },
+    {
       "title": "Normgerechte Heizungsbefüllung",
       "excerpt": "Beim Befüllen oder Nachfüllen einer Heizungsanlage wird auf die Trinkwasserleitung zugegriffen. Dabei ist Vorsicht geboten: Das Heizungswasser darf nicht in das Trinkwassernetz gelangen. Denn Heizungswasser wird mindeste",
       "link": "https://www.sbz-online.de/trinkwasserhygiene/normgerechte-heizungsbefuellung",
@@ -144,43 +180,7 @@
       "dateStr": "24. Nov. 2026",
       "source": "SBZ Monteur",
       "category": "Aktuell"
-    },
-    {
-      "title": "24 Mehrfamilienhäuser in 10 Wochen auf Wärmepumpe umgestellt",
-      "excerpt": "Im Rhein-Erft-Kreis wurden 24 Mehrfamilienhäuser mit rund 300 Wohnungen innerhalb von 10 Wochen von Gas und Öl auf 33 Luft-Wasser-Wärmepumpen von Zewotherm umgestellt.",
-      "link": "https://www.sbz-online.de/meldungen/referenzprojekt-24-mehrfamilienhaeuser-10-wochen-auf-waermepumpe-umgestellt",
-      "date": 1795489207,
-      "dateStr": "24. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Lüftungsanlagen: 5 Tipps zur BEG-Einzelförderung",
-      "excerpt": "Die BEG EM bietet weiterhin Zuschüsse für Lüftungsanlagen – doch die Anforderungen sind gestiegen. Welche technischen Kriterien erfüllt sein müssen, wie der Sanierungsfahrplan-Bonus genutzt wird und welche Schritte bei d",
-      "link": "https://www.sbz-online.de/meldungen/beg-em-lueftungsanlagen-5-tipps-zur-beg-einzelfoerderung",
-      "date": 1795489206,
-      "dateStr": "24. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Förderung"
-    },
-    {
-      "title": "20 Jahre Daikin Altherma: Von Erfahrung inspiriert, für die Zukunft entwickelt",
-      "excerpt": "2006 brachte Daikin die erste Altherma Luft-Wasser-Wärmepumpe auf den europäischen Markt – zu einer Zeit, als Öl- und Gaskessel den Heizungsmarkt bestimmten. Seitdem wurden mehr als 1,5 Millionen Altherma Wärmepumpen in ",
-      "link": "https://www.sbz-online.de/luft-wasser-waermepumpen/20-jahre-daikin-altherma-von-erfahrung-inspiriert-fuer-die-zukunft",
-      "date": 1795420341,
-      "dateStr": "23. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Reflex und Judo bestätigen ZVSHK-Qualität – Clage zieht sich zurück",
-      "excerpt": "Reflex Winkelmann und Judo Wasseraufbereitung haben die Evaluierung des ZVSHK-Qualitätszeichens erfolgreich durchlaufen. Clage hingegen wird die Zertifizierung nicht fortführen.",
-      "link": "https://www.sbz-online.de/meldungen/zvshk-qualitaetszeichen-reflex-und-judo-bestaetigen-zvshk-qualitaet-clage-zieht-sich",
-      "date": 1795402809,
-      "dateStr": "23. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
     }
   ],
-  "fetched": 1796055955
+  "fetched": 1796167286
 }
