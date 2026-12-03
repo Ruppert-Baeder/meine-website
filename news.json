@@ -2,6 +2,51 @@
   "ok": true,
   "articles": [
     {
+      "title": "Moser: KI-Telefonassistent fürs SHK-Handwerk",
+      "excerpt": "Arvia Voice von Moser nimmt Anrufe an, wenn im SHK-Betrieb niemand abheben kann. Der KI-Assistent erfasst Anliegen und Kontaktdaten, damit der Rückruf gut vorbereitet ist.",
+      "link": "https://www.sbz-online.de/meldungen/software-moser-ki-telefonassistent-fuers-shk-handwerk",
+      "date": 1796266807,
+      "dateStr": "3. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Branche"
+    },
+    {
+      "title": "Kludi stellt Ersatzteilblätter für historische Serien online",
+      "excerpt": "Kludi hat Unterlagen zu Serien veröffentlicht, die nicht mehr im Sortiment sind. Sie sollen helfen, ältere Produkte und passende Ersatzteile schnell zu identifizieren.",
+      "link": "https://www.sbz-online.de/meldungen/shk-hersteller-kludi-stellt-ersatzteilblaetter-fuer-historische-serien-online",
+      "date": 1796266806,
+      "dateStr": "3. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "SBZ ruft an bei den HandwerkStars",
+      "excerpt": "In dieser Folge von SBZ ruft an sprechen wir mit Stefan Springer über die Initiative HandwerkStars.",
+      "link": "https://www.sbz-online.de/meldungen/sbz-podcast-sbz-ruft-bei-den-handwerkstars",
+      "date": 1796180408,
+      "dateStr": "2. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Michael Hilpert: Politische Arbeit zahlt sich aus",
+      "excerpt": "Der Bund stockt die Förderung für altersgerechte Bäder 2027 um 20 % auf 60 Mio. Euro auf. Der ZVSHK sieht darin einen Erfolg, fordert aber mehr.",
+      "link": "https://www.sbz-online.de/meldungen/zvshk-statement-michael-hilpert-politische-arbeit-zahlt-sich-aus",
+      "date": 1796180408,
+      "dateStr": "2. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "IFH/Intherm 2028 op­ti­miert Hal­len­struk­tur",
+      "excerpt": "In 2028 präsentiert sich die IFH/Intherm mit einem neuen Hallenkonzept. Das überarbeitete Gelände bietet kurze Wege, eine klare Besucherführung und optimierte Sichtbarkeit für Aussteller.",
+      "link": "https://www.sbz-online.de/meldungen/25-bis-28-april-2028-messe-nuernberg-ifh-intherm-2028-optimiert-hallenstruktur",
+      "date": 1796180406,
+      "dateStr": "2. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Aktuell"
+    },
+    {
       "title": "Materialmangel: SHK-Handwerk fordert fairen Umgang mit Betrieben",
       "excerpt": "Lieferengpässe bei Wärme­pumpen, Spei­chern und Klima­ge­räten: Das SHK-Hand­werk fordert eine faire Belie­ferung strikt nach Bestell­eingang.",
       "link": "https://www.sbz-online.de/meldungen/lieferengpaesse-materialmangel-shk-handwerk-fordert-fairen-umgang-mit-betrieben",
@@ -135,52 +180,7 @@
       "dateStr": "26. Nov. 2026",
       "source": "SBZ Monteur",
       "category": "Branche"
-    },
-    {
-      "title": "GET Nord 2026 zog rund 37.000 Besuchende nach Hamburg",
-      "excerpt": "Die GET Nord 2026 stellte das Zusammenspiel von Elektro- und SHK-Gewerken in den Mittelpunkt. Erstmals findet die nächste Ausgabe 2028 von Mittwoch bis Freitag statt.",
-      "link": "https://www.sbz-online.de/meldungen/messe-hamburg-get-nord-2026-zog-rund-37000-besuchende-nach-hamburg",
-      "date": 1795593607,
-      "dateStr": "25. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Effiziente Wär­me­pum­pen­hy­drau­lik: Link3-Schich­ten­spei­cher im Hotel",
-      "excerpt": "Das Explorer Hotel Stubaital setzt auf Link3-Schichtenspeicher und Wärmepumpen, um Heizenergie und Stromverbrauch zu senken.",
-      "link": "https://www.sbz-online.de/meldungen/referenzprojekt-effiziente-waermepumpenhydraulik-link3-schichtenspeicher-im-hotel",
-      "date": 1795575607,
-      "dateStr": "25. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Wärmepumpen-Infotage: Zweite Saison startet mit rund 4.600 Gästen",
-      "excerpt": "Zu den ersten sieben Terminen der Saison 2026/27 kamen rund 4.600 Besuchende. Lokale SHK-Betriebe beraten dort kostenlos vor und nach neutralen Vorträgen zum Heizungstausch.",
-      "link": "https://www.sbz-online.de/meldungen/veranstaltungsreihe-waermepumpen-infotage-zweite-saison-startet-mit-rund-4600-gaesten",
-      "date": 1795575605,
-      "dateStr": "25. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Neuer Zahlungsstandard für Wärmepumpen und PV-Anlagen",
-      "excerpt": "Das Berliner FinTech Bees & Bears führt einen neuen Zahlungsstandard für Wärmepumpen und PV-Anlagen ein – Kund:innen zahlen erst nach Abnahme, Handwerksbetriebe erhalten die Liquidität trotzdem vorab.",
-      "link": "https://www.sbz-online.de/meldungen/energiemarkt-neuer-zahlungsstandard-fuer-waermepumpen-und-pv-anlagen",
-      "date": 1795575605,
-      "dateStr": "25. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Kalkschutzanlagen trotzen hohen Umgebungstemperaturen",
-      "excerpt": "Die Biocat Kalkschutzanlagen von WaterCryst ermöglichen durch neue Sicherheitskonzepte den Einsatz auch bei Temperaturen bis 40 °C. Dies erweitert die Planungs- und Installationsmöglichkeiten in Heizzentralen.",
-      "link": "https://www.sbz-online.de/meldungen/wasseraufbereitung-kalkschutzanlagen-trotzen-hohen-umgebungstemperaturen",
-      "date": 1795489208,
-      "dateStr": "24. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Aktuell"
     }
   ],
-  "fetched": 1796167286
+  "fetched": 1796272199
 }
