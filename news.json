@@ -2,6 +2,213 @@
   "ok": true,
   "articles": [
     {
+      "title": "DESTATIS: Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026",
+      "excerpt": "-3,1 % zum Vormonat",
+      "link": "https://www.shk-journal.de//news/destatis-auftragseingang-im-verarbeitenden-gewerbe-im-oktober-2026.html",
+      "date": 1796626888,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "Die Gesellschafter der KAISER GROUP übernehmen die SCHELL GmbH &amp; Co. KG",
+      "excerpt": "Der Armaturenhersteller aus Olpe hat wieder einen Gesellschafter, der in Generationen denkt –...",
+      "link": "https://www.shk-journal.de//news/die-gesellschafter-der-kaiser-group-uebernehmen-die-schell-gmbh-co-kg.html",
+      "date": 1796620800,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Folge 1: Irgendwann braucht jeder Betrieb eine Lösung – so klappt die Nachfolge",
+      "excerpt": "Keine Familiennachfolge? Kein Problem, aber auch kein Grund zu warten. 🎙️ Folge 1 von „Heute Chef, morgen frei“: Die wichtigsten ersten Fragen zur Betriebsübergabe. Jetzt reinhören!",
+      "link": "https://www.sbz-online.de/meldungen/sbz-podcast-folge-1-irgendwann-braucht-jeder-betrieb-eine-loesung-so-klappt-die-nachfolge",
+      "date": 1796612408,
+      "dateStr": "7. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "KHS und LSI vereinbaren strategische Allianz",
+      "excerpt": "KHS (D) und LSI (A) wollen künftig länder­über­grei­fend enger zusam­men­ar­bei­ten. Zustimmen müssen noch die Mit­glieder­versammlungen.",
+      "link": "https://www.sbz-online.de/meldungen/kooperation-khs-und-lsi-vereinbaren-strategische-allianz",
+      "date": 1796612408,
+      "dateStr": "7. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "SHK-Fachverbände starten 14. Ehren­amts­kolleg in Halle",
+      "excerpt": "In Halle an der Saale hat das erste Modul des 14. Ehrenamtskollegs stattgefunden. 15 Teilnehmer berei­ten sich dort auf die Gremien­arbeit vor.",
+      "link": "https://www.sbz-online.de/meldungen/ehrenamt-im-handwerk-shk-fachverbaende-starten-14-ehrenamtskolleg-halle",
+      "date": 1796612407,
+      "dateStr": "7. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Verbesserte TECEprofil Module für WC und Waschtisch",
+      "excerpt": "Gutes noch besser machen und Klassiker immer weiter optimieren – mit dieser Ambition stellt TECE...",
+      "link": "https://www.shk-journal.de//news/verbesserte-teceprofil-module-fuer-wc-und-waschtisch-1.html",
+      "date": 1796601540,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "BRÖTJE ergänzt Premium-Wärmepumpe BLW Mono.1 um 12-kW-Variante",
+      "excerpt": "Mehr Leistung für höhere Wärmebedarfe: Mit der BLW Mono 12.1 erweitert BRÖTJE seine...",
+      "link": "https://www.shk-journal.de//news/broetje-ergaenzt-premium-waermepumpe-blw-mono1-um-12-kw-variante.html",
+      "date": 1796601540,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Funktionsumfang von Grundfos Mixit erweitert",
+      "excerpt": "Grundfos hat seine All-in-one-Mischkreislösung Mixit um zusätzliche Funktionen ergänzt, die eine...",
+      "link": "https://www.shk-journal.de//news/funktionsumfang-von-grundfos-mixit-erweitert-3.html",
+      "date": 1796601540,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "ATEC - Webinar: Mit Sicherheit - Trinkwarmwasser - Wärmepumpe - Wohnumfeld",
+      "excerpt": "Am 10. Dezember 2026 um 15:00 - 15:45 Uhr",
+      "link": "https://www.shk-journal.de//news/atec-webinar-mit-sicherheit-trinkwarmwasser-waermepumpe-wohnumfeld-2.html",
+      "date": 1796601540,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "KALDEWEI GESCHENKESUCHE 2026: Luxuriöse Hotelübernachtungen zu gewinnen!",
+      "excerpt": "Die besinnliche Weihnachtszeit steht vor der Tür und Kaldewei hat sich wieder etwas ganz Besonderes...",
+      "link": "https://www.shk-journal.de//news/kaldewei-geschenkesuche-2026-luxurioese-hoteluebernachtungen-zu-gewinnen.html",
+      "date": 1796601480,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "DEPI: Regeln gegen Greenwashing in Kraft",
+      "excerpt": "Worauf Sie jetzt achten müssen!",
+      "link": "https://www.shk-journal.de//news/default-b608c74dc2.html",
+      "date": 1796601360,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "Mitsubishi Electric bietet umfangreiches Fachwissen",
+      "excerpt": "Neues Schulungsprogramm 2026/2027 für Klima-, Lüftungs- und Wärmepumpentechnik",
+      "link": "https://www.shk-journal.de//news/default-fccebfe071-1.html",
+      "date": 1796601240,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Neue Übergangsfittings für SANHA® Heavy Steel Press",
+      "excerpt": "Das SANHA® Heavy Steel Press Sortiment wächst weiter: Ab sofort stehen neue bleifreie...",
+      "link": "https://www.shk-journal.de//news/neue-uebergangsfittings-fuer-sanhar-heavy-steel-press.html",
+      "date": 1796601180,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "NahDran und Sicher dabei! – Geberit bringt 2027 die Branche zusammen",
+      "excerpt": "Zwei Veranstaltungsformate mit unterschiedlichen Themenschwerpunkten rund um SHK und die Zukunft...",
+      "link": "https://www.shk-journal.de//news/nahdran-und-sicher-dabei-geberit-bringt-2027-die-branche-zusammen-2.html",
+      "date": 1796600940,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "IMI-Webinar: GModG - Umsetzung in Wohngebäuden",
+      "excerpt": "Webinar am 10.12.2026 um 15 Uhr.",
+      "link": "https://www.shk-journal.de//news/imi-webinar-gmodg-umsetzung-in-wohngebaeuden-2.html",
+      "date": 1796600820,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "GF auf der BAU 2027: Integrierte Lösungen für Gebäude",
+      "excerpt": "Georg Fischer (GF) zeigt auf der BAU 2027 in München, wie Fachleute Wasser und Energie in Gebäuden...",
+      "link": "https://www.shk-journal.de//news/gf-auf-der-bau-2027-integrierte-loesungen-fuer-gebaeude.html",
+      "date": 1796600700,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "KESSEL - Webinar: Bye bye Pumpensumpf 2.0",
+      "excerpt": "Am 10.12.2026 | 10:00 - 11:00 Uhr | Bye bye Pumpensumpf 2.0",
+      "link": "https://www.shk-journal.de//news/kessel-webinar-bye-bye-pumpensumpf20.html",
+      "date": 1796600400,
+      "dateStr": "7. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "HEATEXPO 2026: Mehr Fachbesucher und Aussteller auf größerer Fläche",
+      "excerpt": "Internationale Leitmesse entwickelt ihr Profil weiter | Nächste Ausgabe vom 23. bis 25. November...",
+      "link": "https://www.shk-journal.de//news/default-33761a52e4.html",
+      "date": 1796514000,
+      "dateStr": "6. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "Nach zwei rückläufigen Jahren wächst die Branche wieder – leichtes Wachstum auch für 2027 erwartet",
+      "excerpt": "Nach zwei rückläufigen Jahren wächst die Branche 2026 wieder. Für 2027 wird ein nominales...",
+      "link": "https://www.shk-journal.de//news/nach-zwei-ruecklaeufigen-jahren-waechst-die-branche-wieder-leichtes-wachstum-auch-fuer-2027-erwartet.html",
+      "date": 1796512800,
+      "dateStr": "6. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "BDH wählt neuen Vizepräsidenten und erweitert sein Verbandsprofil",
+      "excerpt": "Dr. Tillmann von Schroeter wird Vizepräsident. Thomas Donato zieht in den Vorstand ein.\n-\tDie neue...",
+      "link": "https://www.shk-journal.de//news/bdh-waehlt-neuen-vizepraesidenten-und-erweitert-sein-verbandsprofil.html",
+      "date": 1796427180,
+      "dateStr": "5. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "Wolfgang Marzin verlässt Messe Frankfurt",
+      "excerpt": "Wolfgang Marzin wird die Messe Frankfurt auf eigenen Wunsch verlassen. Zum 30.11.26 hat er sein Amt...",
+      "link": "https://www.shk-journal.de//news/wolfgang-marzin-verlaesst-messe-frankfurt.html",
+      "date": 1796426040,
+      "dateStr": "5. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Stiebel Eltron - Neuheit: Innenaufgestellte Heizungs-Luft-Wasser-Wärmepumpe mit R290",
+      "excerpt": "Neue Generation des Stiebel Eltron-Erfolgsmodells WPL-I: mit neuem Kältemittel und ohne...",
+      "link": "https://www.shk-journal.de//news/default-5678f6b67e.html",
+      "date": 1796416200,
+      "dateStr": "4. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Alles aus einer Hand: Individuelle Badgestaltung mit HSK Duschkabinenbau",
+      "excerpt": "Trendstarke Armaturenserie AquaXPro",
+      "link": "https://www.shk-journal.de//news/default-6c9efe2abb.html",
+      "date": 1796416140,
+      "dateStr": "4. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
       "title": "Gesellschafter der Kaiser Group übernehmen Schell",
       "excerpt": "Der Armaturenhersteller Schell aus Olpe hat neue Eigentümer aus Schalksmühle. Marke, Geschäftsführung und Produktionsstandort bleiben erhalten.",
       "link": "https://www.sbz-online.de/meldungen/aquisitionen-gesellschafter-der-kaiser-group-uebernehmen-schell",
@@ -153,34 +360,7 @@
       "dateStr": "30. Nov. 2026",
       "source": "SBZ Monteur",
       "category": "Sanitär"
-    },
-    {
-      "title": "Pulson bietet Ersatzteile und Austauschlösungen für Fremdfabrikate",
-      "excerpt": "Die Pulson GmbH unterstützt SHK-Fachhandwerker und Anlagenbetreiber bei der Instandhaltung und Modernisierung von Wohnungsstationen verschiedener Hersteller. Ersatzteile und Austauschstationen sind teils kurzfristig verf",
-      "link": "https://www.sbz-online.de/meldungen/wohnungsstation-pulson-bietet-ersatzteile-und-austauschloesungen-fuer-fremdfabrikate",
-      "date": 1796007606,
-      "dateStr": "30. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Branche"
-    },
-    {
-      "title": "VdZ wählt Michael Scheller zum Präsidenten",
-      "excerpt": "Oventrop-Manager Michael Scheller führt künftig die VdZ. Er folgt auf Dr. Frank Voßloh, der im Herbst 2026 in den Ruhestand gegangen ist.",
-      "link": "https://www.sbz-online.de/meldungen/verbaende-vdz-waehlt-michael-scheller-zum-praesidenten",
-      "date": 1795766750,
-      "dateStr": "27. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "BDH ernennt neuen Vi­ze­prä­si­den­ten und er­wei­tert sein Profil",
-      "excerpt": "Dr. Tillmann von Schroeter übernimmt das Amt des BDH-Vizepräsidenten. Der Verband schärft seinen Fokus auf Heizungs-, Klima- und Lüftungstechnik.",
-      "link": "https://www.sbz-online.de/meldungen/verbaende-bdh-ernennt-neuen-vizepraesidenten-und-erweitert-sein-profil",
-      "date": 1795748407,
-      "dateStr": "27. Nov. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
     }
   ],
-  "fetched": 1796565944
+  "fetched": 1796661127
 }
