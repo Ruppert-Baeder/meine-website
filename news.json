@@ -2,22 +2,58 @@
   "ok": true,
   "articles": [
     {
-      "title": "Dornbracht: Chalet Style - zwischen Offenheit und Rückzug",
-      "excerpt": "Rau, sinnlich, exklusiv: Der Chalet Style verbindet die Authentizität traditioneller Berghütten mit...",
-      "link": "https://www.shk-journal.de//news/default-c850407d51.html",
-      "date": 1796728140,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
+      "title": "20 Jahre Daikin Altherma: Von Erfahrung inspiriert, für die Zukunft entwickelt",
+      "excerpt": "2006 brachte Daikin die erste Altherma Luft-Wasser-Wärmepumpe auf den europäischen Markt – zu einer Zeit, als Öl- und Gaskessel den Heizungsmarkt bestimmten. Seitdem wurden mehr als 1,5 Millionen Altherma Wärmepumpen in ",
+      "link": "https://www.sbz-online.de/luft-wasser-waermepumpen/20-jahre-daikin-altherma-von-erfahrung-inspiriert-fuer-die-zukunft",
+      "date": 1796814894,
+      "dateStr": "9. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
     },
     {
-      "title": "Aalberts hydronic flow control setzt auf vertikale Lösungen für optimale Systemwasserqualität",
-      "excerpt": "Branchenspezifisch gedacht, ganzheitlich gelöst",
-      "link": "https://www.shk-journal.de//news/aalberts-hydronic-flow-control-setzt-auf-vertikale-loesungen-fuer-optimale-systemwasserqualitaet.html",
-      "date": 1796722638,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
+      "title": "Testzentrum prüft Heliotherm-Wärmepumpen für Grundwasser und Sole",
+      "excerpt": "Eine Heliotherm-Wärmepumpe erreicht im Test des WPZ Buchs einen ETA_s von 353 % im Betrieb mit Grundwasser. Der Hersteller sieht darin den weltweit höchsten bekannten Wert.",
+      "link": "https://www.sbz-online.de/meldungen/waermepumpentechnik-testzentrum-prueft-heliotherm-waermepumpen-fuer-grundwasser-und-sole",
+      "date": 1796785210,
+      "dateStr": "9. Dez. 2026",
+      "source": "SBZ Monteur",
       "category": "Heizung"
+    },
+    {
+      "title": "Wie SHK-Chefs ihre Liquidität durch die Heizungssaison steuern",
+      "excerpt": "Volle Auftragsbücher, aber wenig Geld auf dem Konto? Dr. Volker Furch erklärt, wie SHK-Betriebe ihre Liquidität in der Heizungssaison im Blick behalten und Zahlungen absichern.",
+      "link": "https://www.sbz-online.de/meldungen/betriebsmanagement-wie-shk-chefs-ihre-liquiditaet-durch-die-heizungssaison-steuern",
+      "date": 1796785210,
+      "dateStr": "9. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Stiebel Eltron: App führt durch die Wär­me­pum­pen-Reparatur",
+      "excerpt": "Stiebel Eltron erweitert seine Servicewelt-App um eine geführte Reparatur für wpnext-Wärmepumpen. Die Funktion soll ab 2027 zur Verfügung stehen.",
+      "link": "https://www.sbz-online.de/meldungen/digitale-tools-stiebel-eltron-app-fuehrt-durch-die-waermepumpen-reparatur",
+      "date": 1796785209,
+      "dateStr": "9. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Podcast: Zukunftssicher heizen – Heizungstausch jetzt!?",
+      "excerpt": "Was bringt den Heizungstausch jetzt voran? In Folge #120 des SHK Podcast spricht Dennis Hoeldtke mit Markus Staudt, Hauptgeschäftsführer des BDH, und Daniel Föst, Hauptgeschäftsführer des ZVSHK.",
+      "link": "https://www.sbz-online.de/meldungen/shk-radio-podcast-zukunftssicher-heizen-heizungstausch-jetzt",
+      "date": 1796785209,
+      "dateStr": "9. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Musterhaus temperiert Zuluft über Zehnder-Lüftungsgerät",
+      "excerpt": "Im Mannheimer Musterhaus „Vita 209“ von Hanse Haus kühlt und er­wärmt eine Zehnder-Kühl­einheit die Zuluft. Ein sepa­rates Außen­gerät entfällt.",
+      "link": "https://www.sbz-online.de/meldungen/referenzprojekt-musterhaus-temperiert-zuluft-ueber-zehnder-lueftungsgeraet",
+      "date": 1796785208,
+      "dateStr": "9. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Aktuell"
     },
     {
       "title": "Heizkosten erreichen Höchststand seit 2021",
@@ -47,141 +83,6 @@
       "category": "Heizung"
     },
     {
-      "title": "EWS sucht Vertriebsleiter (m/w/d) Lüftungs- und Gebäudetechnik (EWS 1809) Deutschland | Zweistufiger Vertrieb  Vertriebsführung | Strategische Weiterentwicklung",
-      "excerpt": "Eine starke Marke, innovative Lüftungslösungen und ein Markt voller Möglichkeiten: Unser Mandant...",
-      "link": "https://www.shk-journal.de//news/vertriebsleiter-mwd-lueftungs-und-gebaeudetechnik-ews-1809-deutschland-zweistufiger-vertrieb-vertriebsfuehrung-strategische-weiterentwicklung-1-1-1.html",
-      "date": 1796687940,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Noch bis 31.12.26 von der AFRISO Kältetechnik-Aktion profitieren:",
-      "excerpt": "Z. B. 2 Gasleck-Sensoren für das routinemäßige Absniffen des Kältekreislaufs, inkl. CAPBs®...",
-      "link": "https://www.shk-journal.de//news/noch-bis-311226-von-der-afriso-kaeltetechnik-aktion-profitieren.html",
-      "date": 1796687940,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Caleffi: Ein Vergleichstest der anderen Art",
-      "excerpt": "Was zeichnet eine Reinigungslösung für das Anlagenwasser in Wärmepumpen-Systemen aus?",
-      "link": "https://www.shk-journal.de//news/ein-vergleichstest-der-anderen-art.html",
-      "date": 1796687940,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "JUDO: Intelligente Enthärtung in Bestform",
-      "excerpt": "Weiches Wasser, starke Technik",
-      "link": "https://www.shk-journal.de//news/judo-intelligente-enthaertung-in-bestform-1.html",
-      "date": 1796687940,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "Rundum versorgt mit RESOL",
-      "excerpt": "Regelungstechnik ist unsere Leidenschaft, aber damit unsere Produkte ihr Potenzial voll ausschöpfen...",
-      "link": "https://www.shk-journal.de//news/default-e8ab52a223.html",
-      "date": 1796687940,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Leitfaden für die aquatherm Vorfertigung",
-      "excerpt": "Architekten, Planer, Bauleiter und Spezialisten schätzen zeitsparende Maßnahmen und Abläufe – nicht...",
-      "link": "https://www.shk-journal.de//news/default-2d83398960.html",
-      "date": 1796687880,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Pluggit: Schallschutz und Wohnraumlüftung erfolgreich kombiniert",
-      "excerpt": "Hoher Wohnkomfort beginnt nicht nur bei frischer Luft.",
-      "link": "https://www.shk-journal.de//news/pluggit-schallschutz-und-wohnraumlueftung-erfolgreich-kombiniert.html",
-      "date": 1796687820,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Buderus: Klartext zum neuen Heizsystem",
-      "excerpt": "Mit dem Angebot der „Beratungsexzellenz“ beantwortet Buderus unterschiedlichste Fragen von...",
-      "link": "https://www.shk-journal.de//news/buderus-klartext-zum-neuen-heizsystem.html",
-      "date": 1796687640,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "RabbAcademy - Webinar: Neues Gebäudemodernisierungsgesetz und Holzfeuerungen",
-      "excerpt": "Am 11. Dezember 2026 um 11:00 Uhr ca. 1 Std.",
-      "link": "https://www.shk-journal.de//news/rabbacademy-webinar-neues-gebaeudemodernisierungsgesetz-und-holzfeuerungen.html",
-      "date": 1796687520,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Systemlösungen von REHAU überzeugen im ländlichen Raum und bei Stadtwerken",
-      "excerpt": "Gamechanger für den Wärmenetzausbau im Gebäudebestand",
-      "link": "https://www.shk-journal.de//news/default-484b67b02e.html",
-      "date": 1796687280,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Fröling sucht Kundendienst-Techniker für den Großraum Arnsberg und Hamm",
-      "excerpt": "Fröling ist einer der führenden europäischen Hersteller innovativer und umweltfreundlicher...",
-      "link": "https://www.shk-journal.de//news/froeling-sucht-kundendienst-techniker-in-den-region-2-2-2-2-2-2-2-2-3-2-2-2-2-3-2-2-2-2-6-1.html",
-      "date": 1796687160,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Pentair JUNG PUMPEN:  Gebäude- und Grundstücksentwässerung  - Seminar Einbau und Wartung",
-      "excerpt": "Am 25.02.2027 um 09:00 bis 16:00 Uhr, Steinhagen",
-      "link": "https://www.shk-journal.de//news/pentair-jung-pumpen-gebaeude-und-grundstuecksentwaesserung-seminar-einbau-und-wartung-1.html",
-      "date": 1796686740,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "NORDWEST Haustechnik: 📢 Neue Impulse für die Haustechnik – jetzt entdecken!",
-      "excerpt": "Die neue NEWS-Ausgabe ist da und hält wieder spannende Einblicke aus der NORDWEST Haustechnik.",
-      "link": "https://www.shk-journal.de//news/nordwest-haustechnik-neue-impulse-fuer-die-haustechnik-jetzt-entdecken.html",
-      "date": 1796686740,
-      "dateStr": "8. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "DESTATIS: Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026",
-      "excerpt": "-3,1 % zum Vormonat",
-      "link": "https://www.shk-journal.de//news/destatis-auftragseingang-im-verarbeitenden-gewerbe-im-oktober-2026.html",
-      "date": 1796626888,
-      "dateStr": "7. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Die Gesellschafter der KAISER GROUP übernehmen die SCHELL GmbH &amp; Co. KG",
-      "excerpt": "Der Armaturenhersteller aus Olpe hat wieder einen Gesellschafter, der in Generationen denkt –...",
-      "link": "https://www.shk-journal.de//news/die-gesellschafter-der-kaiser-group-uebernehmen-die-schell-gmbh-co-kg.html",
-      "date": 1796620800,
-      "dateStr": "7. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
       "title": "Folge 1: Irgendwann braucht jeder Betrieb eine Lösung – so klappt die Nachfolge",
       "excerpt": "Keine Familiennachfolge? Kein Problem, aber auch kein Grund zu warten. 🎙️ Folge 1 von „Heute Chef, morgen frei“: Die wichtigsten ersten Fragen zur Betriebsübergabe. Jetzt reinhören!",
       "link": "https://www.sbz-online.de/meldungen/sbz-podcast-folge-1-irgendwann-braucht-jeder-betrieb-eine-loesung-so-klappt-die-nachfolge",
@@ -207,33 +108,6 @@
       "dateStr": "7. Dez. 2026",
       "source": "SBZ Monteur",
       "category": "Heizung"
-    },
-    {
-      "title": "Verbesserte TECEprofil Module für WC und Waschtisch",
-      "excerpt": "Gutes noch besser machen und Klassiker immer weiter optimieren – mit dieser Ambition stellt TECE...",
-      "link": "https://www.shk-journal.de//news/verbesserte-teceprofil-module-fuer-wc-und-waschtisch-1.html",
-      "date": 1796601540,
-      "dateStr": "7. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Sanitär"
-    },
-    {
-      "title": "BRÖTJE ergänzt Premium-Wärmepumpe BLW Mono.1 um 12-kW-Variante",
-      "excerpt": "Mehr Leistung für höhere Wärmebedarfe: Mit der BLW Mono 12.1 erweitert BRÖTJE seine...",
-      "link": "https://www.shk-journal.de//news/broetje-ergaenzt-premium-waermepumpe-blw-mono1-um-12-kw-variante.html",
-      "date": 1796601540,
-      "dateStr": "7. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "Funktionsumfang von Grundfos Mixit erweitert",
-      "excerpt": "Grundfos hat seine All-in-one-Mischkreislösung Mixit um zusätzliche Funktionen ergänzt, die eine...",
-      "link": "https://www.shk-journal.de//news/funktionsumfang-von-grundfos-mixit-erweitert-3.html",
-      "date": 1796601540,
-      "dateStr": "7. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
     },
     {
       "title": "Gesellschafter der Kaiser Group übernehmen Schell",
@@ -306,61 +180,7 @@
       "dateStr": "2. Dez. 2026",
       "source": "SBZ Monteur",
       "category": "Heizung"
-    },
-    {
-      "title": "Michael Hilpert: Politische Arbeit zahlt sich aus",
-      "excerpt": "Der Bund stockt die Förderung für altersgerechte Bäder 2027 um 20 % auf 60 Mio. Euro auf. Der ZVSHK sieht darin einen Erfolg, fordert aber mehr.",
-      "link": "https://www.sbz-online.de/meldungen/zvshk-statement-michael-hilpert-politische-arbeit-zahlt-sich-aus",
-      "date": 1796180408,
-      "dateStr": "2. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "IFH/Intherm 2028 op­ti­miert Hal­len­struk­tur",
-      "excerpt": "In 2028 präsentiert sich die IFH/Intherm mit einem neuen Hallenkonzept. Das überarbeitete Gelände bietet kurze Wege, eine klare Besucherführung und optimierte Sichtbarkeit für Aussteller.",
-      "link": "https://www.sbz-online.de/meldungen/25-bis-28-april-2028-messe-nuernberg-ifh-intherm-2028-optimiert-hallenstruktur",
-      "date": 1796180406,
-      "dateStr": "2. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Materialmangel: SHK-Handwerk fordert fairen Umgang mit Betrieben",
-      "excerpt": "Lieferengpässe bei Wärme­pumpen, Spei­chern und Klima­ge­räten: Das SHK-Hand­werk fordert eine faire Belie­ferung strikt nach Bestell­eingang.",
-      "link": "https://www.sbz-online.de/meldungen/lieferengpaesse-materialmangel-shk-handwerk-fordert-fairen-umgang-mit-betrieben",
-      "date": 1796123096,
-      "dateStr": "1. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "5 Tipps für den Start in die Selbstständigkeit",
-      "excerpt": "Über 150 Interessierte informierten sich beim Gründertag in Stuttgart über den Weg in die Selbstständigkeit. Die Kammern werben auch für Betriebsübernahmen.",
-      "link": "https://www.sbz-online.de/meldungen/nachwuchsunternehmerinnen-5-tipps-fuer-den-start-die-selbststaendigkeit",
-      "date": 1796118023,
-      "dateStr": "1. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Branche"
-    },
-    {
-      "title": "Garant Bad + Haus verbindet Messe und Kongress in neuem Format",
-      "excerpt": "Der SHK-Verband Garant Bad + Haus hat in Köln erstmals Lieferantenmesse und Fachkongress an einem Tag kombiniert. Rund 40 Aussteller und ca. 250 Teilnehmende kamen ins Stadion.",
-      "link": "https://www.sbz-online.de/meldungen/shk-branchentreff-garant-bad-haus-verbindet-messe-und-kongress-neuem-format",
-      "date": 1796094006,
-      "dateStr": "1. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Personelle Veränderungen in der SHK-Branche",
-      "excerpt": "Neue Positionen bei Wildeboer Bauteile und beim VDMA Sanitärtechnik und -design sowie ein Abschied beim DG Haustechnik.",
-      "link": "https://www.sbz-online.de/meldungen/personalien-personelle-veraenderungen-der-shk-branche-38",
-      "date": 1796094005,
-      "dateStr": "1. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Sanitär"
     }
   ],
-  "fetched": 1796746022
+  "fetched": 1796841387
 }
