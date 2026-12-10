@@ -2,6 +2,42 @@
   "ok": true,
   "articles": [
     {
+      "title": "Garant Bad + Haus benennt sich in Garant Haustechnik um",
+      "excerpt": "Mit dem neuen Namen Garant Haus­technik richtet sich der SHK-Verband stärker auf Wärme, Klima und Energie aus.",
+      "link": "https://www.sbz-online.de/meldungen/verbaende-garant-bad-haus-benennt-sich-garant-haustechnik-um",
+      "date": 1796896523,
+      "dateStr": "10. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "VDS rückt das Badezimmer in den Mittelpunkt",
+      "excerpt": "Die Vereinigung Deutsche Sanitärwirtschaft (VDS) stellt zur ISH 2027 ein neues Workshop-Format für Architekten und Badplaner vor. Zudem benennt der Verband fünf Badtrends und greift das Mieterbad erneut auf.",
+      "link": "https://www.sbz-online.de/meldungen/ish-2027-vds-rueckt-das-badezimmer-den-mittelpunkt",
+      "date": 1796888804,
+      "dateStr": "10. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Fraunhofer IEG zeigt Wege zur geothermischen Wärmeversorgung",
+      "excerpt": "Das Fraunhofer IEG stellt auf der GeoTherm 2027 vor, wie Geothermie, Wärmenetze, Speicher und Wärmepumpen zusammenwirken können. Im Fokus steht die Umsetzung konkreter Projekte.",
+      "link": "https://www.sbz-online.de/meldungen/geotherm-2027-fraunhofer-ieg-zeigt-wege-zur-geothermischen-waermeversorgung",
+      "date": 1796871608,
+      "dateStr": "10. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "VdZ richtet erstmals einen Immo­bilien­tag auf der ISH aus",
+      "excerpt": "Die VdZ lädt auf der ISH 2027 in Frankfurt am Main zum Immo­bilien­tag. Das Format soll Immo­bilien­wirt­schaft und Gebäu­de­tech­nik enger verbinden.",
+      "link": "https://www.sbz-online.de/meldungen/17032027-messe-frankfurt-vdz-richtet-erstmals-einen-immobilientag-auf-der-ish-aus",
+      "date": 1796871606,
+      "dateStr": "10. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
       "title": "20 Jahre Daikin Altherma: Von Erfahrung inspiriert, für die Zukunft entwickelt",
       "excerpt": "2006 brachte Daikin die erste Altherma Luft-Wasser-Wärmepumpe auf den europäischen Markt – zu einer Zeit, als Öl- und Gaskessel den Heizungsmarkt bestimmten. Seitdem wurden mehr als 1,5 Millionen Altherma Wärmepumpen in ",
       "link": "https://www.sbz-online.de/luft-wasser-waermepumpen/20-jahre-daikin-altherma-von-erfahrung-inspiriert-fuer-die-zukunft",
@@ -144,43 +180,7 @@
       "dateStr": "3. Dez. 2026",
       "source": "SBZ Monteur",
       "category": "Sanitär"
-    },
-    {
-      "title": "Digital vom Aufmaß zur Badplanung – so funktioniert’s in der Praxis",
-      "excerpt": "Wie lassen sich Räume präzise erfassen, Kundenwünsche anschaulich umsetzen und Informationen für die Baustelle aufbereiten? Die Geerkens GmbH verbindet dafür HottScan und Palette CAD. Wie dieser praktische Workflow funkt",
-      "link": "https://www.sbz-online.de/software/digital-vom-aufmass-zur-badplanung-so-funktionierts-der-praxis",
-      "date": 1796278072,
-      "dateStr": "3. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Sanitär"
-    },
-    {
-      "title": "Moser: KI-Telefonassistent fürs SHK-Handwerk",
-      "excerpt": "Arvia Voice von Moser nimmt Anrufe an, wenn im SHK-Betrieb niemand abheben kann. Der KI-Assistent erfasst Anliegen und Kontaktdaten, damit der Rückruf gut vorbereitet ist.",
-      "link": "https://www.sbz-online.de/meldungen/software-moser-ki-telefonassistent-fuers-shk-handwerk",
-      "date": 1796266807,
-      "dateStr": "3. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Branche"
-    },
-    {
-      "title": "Kludi stellt Ersatzteilblätter für historische Serien online",
-      "excerpt": "Kludi hat Unterlagen zu Serien veröffentlicht, die nicht mehr im Sortiment sind. Sie sollen helfen, ältere Produkte und passende Ersatzteile schnell zu identifizieren.",
-      "link": "https://www.sbz-online.de/meldungen/shk-hersteller-kludi-stellt-ersatzteilblaetter-fuer-historische-serien-online",
-      "date": 1796266806,
-      "dateStr": "3. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "SBZ ruft an bei den HandwerkStars",
-      "excerpt": "In dieser Folge von SBZ ruft an sprechen wir mit Stefan Springer über die Initiative HandwerkStars.",
-      "link": "https://www.sbz-online.de/meldungen/sbz-podcast-sbz-ruft-bei-den-handwerkstars",
-      "date": 1796180408,
-      "dateStr": "2. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
     }
   ],
-  "fetched": 1796841387
+  "fetched": 1796934473
 }
