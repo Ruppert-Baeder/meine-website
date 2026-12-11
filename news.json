@@ -2,6 +2,33 @@
   "ok": true,
   "articles": [
     {
+      "title": "BuGG-Seminarprogramm 2027 mit Zertifikat zum Fachberater",
+      "excerpt": "Der Bundesverband GebäudeGrün (BuGG) hat sein Online-Seminarprogramm für 2027 veröffentlicht. Es reicht von Grundlagen zu Dach- und Fassadenbegrünung bis zu Spezialthemen wie dem Solargründach.",
+      "link": "https://www.sbz-online.de/meldungen/begruente-gebaeude-bugg-seminarprogramm-2027-mit-zertifikat-zum-fachberater",
+      "date": 1796965207,
+      "dateStr": "11. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Heizung"
+    },
+    {
+      "title": "Walraven legt Planungsratgeber in 23. Auflage vor",
+      "excerpt": "Walraven hat die 23. Auflage seines Brandschutz Planungsratgebers veröffentlicht. Das Nachschlagewerk umfasst 108 Seiten zu Planung und Ausführung im baulichen Brandschutz.",
+      "link": "https://www.sbz-online.de/meldungen/brandschutz-walraven-legt-planungsratgeber-23-auflage-vor",
+      "date": 1796958008,
+      "dateStr": "11. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Aktuell"
+    },
+    {
+      "title": "Lüftungstechnik: Ventomaxx bün­delt Vertrieb über die GC-Gruppe",
+      "excerpt": "Ab 1. Januar 2027 bietet die GC-Gruppe Ventomaxx-Produkte bevorzugt an. Die Baureihen Easy und Flex sind dann ab Lager lieferbar.",
+      "link": "https://www.sbz-online.de/meldungen/grosshandel-lueftungstechnik-ventomaxx-buendelt-vertrieb-ueber-die-gc-gruppe",
+      "date": 1796958007,
+      "dateStr": "11. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Aktuell"
+    },
+    {
       "title": "Garant Bad + Haus benennt sich in Garant Haustechnik um",
       "excerpt": "Mit dem neuen Namen Garant Haus­technik richtet sich der SHK-Verband stärker auf Wärme, Klima und Energie aus.",
       "link": "https://www.sbz-online.de/meldungen/verbaende-garant-bad-haus-benennt-sich-garant-haustechnik-um",
@@ -153,34 +180,7 @@
       "dateStr": "4. Dez. 2026",
       "source": "SBZ Monteur",
       "category": "Heizung"
-    },
-    {
-      "title": "HKS eröffnet Fachhandel für Heizungs- und Gebäudetechnik",
-      "excerpt": "Der neue Onlineshop HKS Energy liefert Technik für Wartung und Reparatur.",
-      "link": "https://www.sbz-online.de/meldungen/shk-fachhandel-hks-eroeffnet-fachhandel-fuer-heizungs-und-gebaeudetechnik",
-      "date": 1796353206,
-      "dateStr": "4. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "BMUKN: Leitlinien zum Umgang mit Wasser­knappheit",
-      "excerpt": "Wird das Wasser bei Trockenheit knapp, helfen neue Leitlinien Städten und Gemein­den bei der Ent­schei­dung, wie es ver­teilt wird.",
-      "link": "https://www.sbz-online.de/meldungen/wassermanagement-bmukn-leitlinien-zum-umgang-mit-wasserknappheit",
-      "date": 1796353205,
-      "dateStr": "4. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Sanitär"
-    },
-    {
-      "title": "Wasserzähler mit dauerhafter Stromversorgung von HERZ Messtechnik.",
-      "excerpt": "Ultraschall-Präzision mit maximaler Konnektivität von Betriebssystemen. Der Ultraschallwasserzähler von HERZ Messtechnik in 24 VDC oder 230 VAC.",
-      "link": "https://www.sbz-online.de/mess-und-regeltechnik/wasserzaehler-mit-dauerhafter-stromversorgung-von-herz-messtechnik",
-      "date": 1796283449,
-      "dateStr": "3. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Sanitär"
     }
   ],
-  "fetched": 1796934473
+  "fetched": 1797025019
 }
