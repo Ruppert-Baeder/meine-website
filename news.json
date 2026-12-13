@@ -2,6 +2,186 @@
   "ok": true,
   "articles": [
     {
+      "title": "Handwerk hilft: SHK-Innungsbetriebe engagieren sich für den Tierschutz",
+      "excerpt": "Drei Innungsfachbetriebe aus NRW schließen sich zusammen, um das Tierheim Krefeld mit Klimaanlagen...",
+      "link": "https://www.shk-journal.de//news/handwerk-hilft-shk-innungsbetriebe-engagieren-sich-fuer-den-tierschutz.html",
+      "date": 1797119400,
+      "dateStr": "13. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "Mitgliederversammlung DG Haustechnik",
+      "excerpt": "Geschäftsführerin Suzy Aksoy nennt Ziele für ihre Verbandsarbeit ab 2027",
+      "link": "https://www.shk-journal.de//news/default-279c58e80b.html",
+      "date": 1797119100,
+      "dateStr": "13. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "VdZ plant Immobilientag auf der ISH 2027: Gebäudetechnik als Schlüssel für zukunftsfähige Immobilienbestände",
+      "excerpt": "Am 17. März 2027 rückt die VdZ die Anforderungen der Immobilienwirtschaft auf der Weltleitmesse für...",
+      "link": "https://www.shk-journal.de//news/vdz-plant-immobilientag-auf-der-ish-2027-gebaeudetechnik-als-schluessel-fuer-zukunftsfaehige-immobilienbestaende.html",
+      "date": 1797032460,
+      "dateStr": "12. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Förderung"
+    },
+    {
+      "title": "Kalter November und stärkere Nachfrage von Großverbrauchern lassen Gasverbrauch steigen – diversifizierte Gasversorgung bewährt sich",
+      "excerpt": "Der Gasverbrauch in Deutschland lag im November neun Prozent über dem Vorjahresmonat, die...",
+      "link": "https://www.shk-journal.de//news/kalter-november-und-staerkere-nachfrage-von-grossverbrauchern-lassen-gasverbrauch-steigen-diversifizierte-gasversorgung-bewaehrt-sich.html",
+      "date": 1797030660,
+      "dateStr": "12. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "ReSus Consult übernimmt TGA Personalberatung",
+      "excerpt": "Die ReSus Consult GmbH, Siegburg, übernimmt zum 1. Januar 2027 die TGA Personalberatungs GmbH aus...",
+      "link": "https://www.shk-journal.de//news/resus-consult-uebernimmt-tga-personalberatung.html",
+      "date": 1797021000,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "Aus GARANT Bad + Haus wird GARANT Haustechnik",
+      "excerpt": "SHK-Verband richtet sich auf Zukunftsthemen aus",
+      "link": "https://www.shk-journal.de//news/default-dcedf9acfe.html",
+      "date": 1797020940,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Elektrischer Badheizkörper Baro-E von HSK Duschkabinenbau",
+      "excerpt": "Klare Linien, starke Leistung, smarte Steuerung",
+      "link": "https://www.shk-journal.de//news/default-b0c8193885.html",
+      "date": 1797020880,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Artweger mit Langzeit-Schutz für Duschgläser",
+      "excerpt": "Dauerhaft pflegeleichtes ARTCLEAR GLAS",
+      "link": "https://www.shk-journal.de//news/default-38083e8c51.html",
+      "date": 1797020760,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "DAS HARGASSNER WINTER-PAKET IST DA",
+      "excerpt": "JETZT BESTELLEN &amp; ZUBEHÖR ZUM HALBEN PREIS SICHERN",
+      "link": "https://www.shk-journal.de//news/das-hargassner-winter-paket-ist-da.html",
+      "date": 1797020700,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Ganzheitliche Technik aus eigener Entwicklung: das wärmeintelligente Gesamtsystem von ÖkoFEN",
+      "excerpt": "Strom erzeugen, Wärme verteilen, Reserven speichern – im wärmeintelligenten Gesamtsystem arbeiten...",
+      "link": "https://www.shk-journal.de//news/ganzheitliche-technik-aus-eigener-entwicklung-das-waermeintelligente-gesamtsystem-von-oekofen.html",
+      "date": 1797020640,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "AirClean und ZipLess – ein starkes System für professionellen Staubschutz",
+      "excerpt": "Sauber renovieren, Kunden begeistern und Wettbewerbsvorteile sichern: Die Kombination aus...",
+      "link": "https://www.shk-journal.de//news/airclean-und-zipless-ein-starkes-system-fuer-professionellen-staubschutz.html",
+      "date": 1797020520,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "KAN-therm bietet Lösungen zum Beginn der Heizperiode",
+      "excerpt": "Heizkreisverteiler im Bestand",
+      "link": "https://www.shk-journal.de//news/kan-therm-bietet-loesungen-zum-beginn-der-heizperiode.html",
+      "date": 1797020460,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Aktuell"
+    },
+    {
+      "title": "acquabella: Badezimmer 2027 - Wie Wellness auch auf kleiner Fläche gelingt",
+      "excerpt": "Weniger Quadratmeter, mehr Wohlfühlqualität: Natürliche Oberflächen, durchdachte Sanitärlösungen...",
+      "link": "https://www.shk-journal.de//news/default-31545aa44c.html",
+      "date": 1797020460,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "DOYMA: Für Neuanschlüsse in Bestandsgebäuden",
+      "excerpt": "Die Sanierungslösung wird mit Hülsrohr geliefert und ermöglicht eine Vielzahl an Optionen für die...",
+      "link": "https://www.shk-journal.de//news/default-8952c7b9fd.html",
+      "date": 1797020460,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "AFRISO stellt Füllstandmessgerät TankControl 25 für Wasser, Heizöl und weitere Medien vor",
+      "excerpt": "Smarte Füllstandmessung mit Cloudanbindung",
+      "link": "https://www.shk-journal.de//news/afriso-stellt-fuellstandmessgeraet-tankcontrol-25-fuer-wasser-heizoel-und-weitere-medien-vor.html",
+      "date": 1797020340,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "repaBAD: Wir bringen Farbe in Ihr Bad",
+      "excerpt": "Immer mehr Kunden legen Wert auf individuelle Lösungen, die ihren persönlichen Stil widerspiegeln...",
+      "link": "https://www.shk-journal.de//news/wir-bringen-farbe-in-ihr-bad.html",
+      "date": 1797019500,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Einzigartiger Stil: Die Crash-Glas-Schiebetür von GEO",
+      "excerpt": "Wer das Außergewöhnliche für sein Badezimmer sucht, findet in GEOs exklusiver Crash-Glas-Schiebetür...",
+      "link": "https://www.shk-journal.de//news/default-d6fb6e696e-1-1-1.html",
+      "date": 1797019320,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
+      "title": "WOLF auf der BAU 2027:  Mehrfamilienhäuser mit System sanieren",
+      "excerpt": "Nach der positiven Resonanz im Messejahr 2026 präsentiert sich WOLF zum Jahresauftakt vom 11. bis...",
+      "link": "https://www.shk-journal.de//news/default-541303c674.html",
+      "date": 1797019140,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Sie brauchen eine neue Geschäftsführung oder Vertriebsleitung. Wen können Sie anrufen, ohne dass die Suche die Runde macht?",
+      "excerpt": "Die Nachfolge in der Geschäftsführung steht an, die Exportleitung soll neu besetzt werden oder der...",
+      "link": "https://www.shk-journal.de//news/sie-brauchen-eine-neue-geschaeftsfuehrung-oder-vertriebsleitung-wen-koennen-sie-anrufen-ohne-dass-die-suche-die-runde-macht.html",
+      "date": 1797019140,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "Ist Ihr Betrieb überhaupt bereit für einen Nachfolger?",
+      "excerpt": "Viele Handwerksunternehmer machen sich Gedanken darüber, wer irgendwann ihren Betrieb übernehmen...",
+      "link": "https://www.shk-journal.de//news/ist-ihr-betrieb-ueberhaupt-bereit-fuer-einen-nachfolger.html",
+      "date": 1797019140,
+      "dateStr": "11. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
       "title": "BuGG-Seminarprogramm 2027 mit Zertifikat zum Fachberater",
       "excerpt": "Der Bundesverband GebäudeGrün (BuGG) hat sein Online-Seminarprogramm für 2027 veröffentlicht. Es reicht von Grundlagen zu Dach- und Fassadenbegrünung bis zu Spezialthemen wie dem Solargründach.",
       "link": "https://www.sbz-online.de/meldungen/begruente-gebaeude-bugg-seminarprogramm-2027-mit-zertifikat-zum-fachberater",
@@ -182,5 +362,5 @@
       "category": "Heizung"
     }
   ],
-  "fetched": 1797106709
+  "fetched": 1797190747
 }
