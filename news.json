@@ -2,6 +2,42 @@
   "ok": true,
   "articles": [
     {
+      "title": "Digital vom Aufmaß zur Badplanung – so funktioniert’s in der Praxis",
+      "excerpt": "Wie lassen sich Räume präzise erfassen, Kundenwünsche anschaulich umsetzen und Informationen für die Baustelle aufbereiten? Die Geerkens GmbH verbindet dafür HottScan und Palette CAD. Wie dieser praktische Workflow funkt",
+      "link": "https://www.sbz-online.de/software/digital-vom-aufmass-zur-badplanung-so-funktionierts-der-praxis",
+      "date": 1797489825,
+      "dateStr": "17. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Badplanungs-Akademie 2027: Kurs Süd startet im März",
+      "excerpt": "Am 9. März startet der Kurs Süd der Badplanungs-Akademie von Dein CreativLab. Die Ausbildung richtet sich an Quereinsteiger und neue Badverkäufer.",
+      "link": "https://www.sbz-online.de/meldungen/dein-creativ-lab-badplanungs-akademie-2027-kurs-sued-startet-im-maerz",
+      "date": 1797488330,
+      "dateStr": "17. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Sanitär"
+    },
+    {
+      "title": "Wildeboer plant Verwaltungs- und Schulungsgebäude in Weener",
+      "excerpt": "Am Stammsitz Weener will der Bauteilehersteller Wideboer einen Neubau mit Produkt- und Praxisforum errichten. Der Baubeginn ist für 2028 vorgesehen.",
+      "link": "https://www.sbz-online.de/meldungen/shk-hersteller-wildeboer-plant-verwaltungs-und-schulungsgebaeude-weener",
+      "date": 1797476408,
+      "dateStr": "17. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Aktuell"
+    },
+    {
+      "title": "Geberit zeigt Neuheiten 2027 am 12. Januar im Livestream",
+      "excerpt": "Geberit stellt seine Neu­hei­ten am 12. Januar 2027 in einer rund 30-minü­tigen digi­talen Preview vor, noch vor der Geberit NahDran und der ISH.",
+      "link": "https://www.sbz-online.de/meldungen/shk-hersteller-geberit-zeigt-neuheiten-2027-am-12-januar-im-livestream",
+      "date": 1797476407,
+      "dateStr": "17. Dez. 2026",
+      "source": "SBZ Monteur",
+      "category": "Aktuell"
+    },
+    {
       "title": "Seminar: Hydraulik als Effizienzbooster für moderne Heizungssysteme",
       "excerpt": "Zwei eintägige Praxisseminare zum Thema Hydraulik bietet HG Baunach Ende Januar 2027 in Hückel­hoven an.",
       "link": "https://www.sbz-online.de/meldungen/26-28-januar-2027-arnsberg-seminar-hydraulik-als-effizienzbooster-fuer-moderne",
@@ -144,43 +180,7 @@
       "dateStr": "10. Dez. 2026",
       "source": "SBZ Monteur",
       "category": "Heizung"
-    },
-    {
-      "title": "20 Jahre Daikin Altherma: Von Erfahrung inspiriert, für die Zukunft entwickelt",
-      "excerpt": "2006 brachte Daikin die erste Altherma Luft-Wasser-Wärmepumpe auf den europäischen Markt – zu einer Zeit, als Öl- und Gaskessel den Heizungsmarkt bestimmten. Seitdem wurden mehr als 1,5 Millionen Altherma Wärmepumpen in ",
-      "link": "https://www.sbz-online.de/luft-wasser-waermepumpen/20-jahre-daikin-altherma-von-erfahrung-inspiriert-fuer-die-zukunft",
-      "date": 1796814894,
-      "dateStr": "9. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Testzentrum prüft Heliotherm-Wärmepumpen für Grundwasser und Sole",
-      "excerpt": "Eine Heliotherm-Wärmepumpe erreicht im Test des WPZ Buchs einen ETA_s von 353 % im Betrieb mit Grundwasser. Der Hersteller sieht darin den weltweit höchsten bekannten Wert.",
-      "link": "https://www.sbz-online.de/meldungen/waermepumpentechnik-testzentrum-prueft-heliotherm-waermepumpen-fuer-grundwasser-und-sole",
-      "date": 1796785210,
-      "dateStr": "9. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Wie SHK-Chefs ihre Liquidität durch die Heizungssaison steuern",
-      "excerpt": "Volle Auftragsbücher, aber wenig Geld auf dem Konto? Dr. Volker Furch erklärt, wie SHK-Betriebe ihre Liquidität in der Heizungssaison im Blick behalten und Zahlungen absichern.",
-      "link": "https://www.sbz-online.de/meldungen/betriebsmanagement-wie-shk-chefs-ihre-liquiditaet-durch-die-heizungssaison-steuern",
-      "date": 1796785210,
-      "dateStr": "9. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
-    },
-    {
-      "title": "Stiebel Eltron: App führt durch die Wär­me­pum­pen-Reparatur",
-      "excerpt": "Stiebel Eltron erweitert seine Servicewelt-App um eine geführte Reparatur für wpnext-Wärmepumpen. Die Funktion soll ab 2027 zur Verfügung stehen.",
-      "link": "https://www.sbz-online.de/meldungen/digitale-tools-stiebel-eltron-app-fuehrt-durch-die-waermepumpen-reparatur",
-      "date": 1796785209,
-      "dateStr": "9. Dez. 2026",
-      "source": "SBZ Monteur",
-      "category": "Heizung"
     }
   ],
-  "fetched": 1797435815
+  "fetched": 1797506486
 }
