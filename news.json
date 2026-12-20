@@ -2,6 +2,24 @@
   "ok": true,
   "articles": [
     {
+      "title": "Heizungsmarkt erholt sich: Wärmepumpen treiben Wachstum",
+      "excerpt": "Bis Ende September steigt der Heizungsabsatz in Deutschland um 16 Prozent auf 534.500 Geräte. - Der...",
+      "link": "https://www.shk-journal.de//news/heizungsmarkt-erholt-sich-waermepumpen-treiben-wachstum.html",
+      "date": 1797724560,
+      "dateStr": "20. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Heizung"
+    },
+    {
+      "title": "VDS: Deutsche Sanitärwirtschaft zeigt auf der ISH 2027 ihre Innovationskraft",
+      "excerpt": "Die Branche präsentiert der internationalen Fachwelt vom 15. bis 19. März 2027 in Frankfurt...",
+      "link": "https://www.shk-journal.de//news/deutsche-sanitaerwirtschaft-zeigt-auf-der-ish-2027-ihre-innovationskraft.html",
+      "date": 1797722640,
+      "dateStr": "20. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Sanitär"
+    },
+    {
       "title": "Highlights: ​Starke Ausstellerbeteiligung und neue Impulse für die Baubranche",
       "excerpt": "​​Über 2.000 Aussteller und erneut alle 18 Messehallen belegt - ​Modulbau deutlich erweitert,...",
       "link": "https://www.shk-journal.de//news/default-9a7cd88bcd.html",
@@ -162,24 +180,6 @@
       "dateStr": "18. Dez. 2026",
       "source": "SHK Journal",
       "category": "Heizung"
-    },
-    {
-      "title": "REMKO: Speichermodul KWS Neo compact für die Wärmepumpen-Serie WKM Pro",
-      "excerpt": "Ein Gerät für Heizung, Kühlung und Warmwasser – das steht jetzt mit dem Innenmodul KWS Neo compact...",
-      "link": "https://www.shk-journal.de//news/remko-speichermodul-kws-neo-compact-fuer-die-waermepumpen-serie-wkm-pro.html",
-      "date": 1797624240,
-      "dateStr": "18. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "DOYMA: Noch unsicher, welches Produkt passt?",
-      "excerpt": "Auf der BAU 2027 zeigen wir Ihnen unsere Produktvielfalt.",
-      "link": "https://www.shk-journal.de//news/doyma-noch-unsicher-welches-produkt-passt.html",
-      "date": 1797624180,
-      "dateStr": "18. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
     },
     {
       "title": "2026-Q1-Q3: Heizungsmarkt wächst nur bei Wärmepumpen",
@@ -362,5 +362,5 @@
       "category": "Heizung"
     }
   ],
-  "fetched": 1797675904
+  "fetched": 1797762667
 }
