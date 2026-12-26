@@ -2,6 +2,24 @@
   "ok": true,
   "articles": [
     {
+      "title": "Energiesparmesse 2027: Die SHK-Branche trifft sich in Wels",
+      "excerpt": "Mehr Aussteller, mehr Themen und namhafte Hersteller, die nach längerer Pause wieder dabei sind:...",
+      "link": "https://www.shk-journal.de//news/default-fd941e6cc7.html",
+      "date": 1798242720,
+      "dateStr": "26. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "elektrotechnik 2027: Start-ups bringen neue Lösungen für die Elektrobranche nach Dortmund",
+      "excerpt": "Neue Start-up-Area verbindet KI, digitale Qualifizierung und intelligente Gebäudetechnik | Founders...",
+      "link": "https://www.shk-journal.de//news/default-7d941bf680.html",
+      "date": 1798242120,
+      "dateStr": "26. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Smart Home"
+    },
+    {
       "title": "​​Leitthema Digitalisierung und Produktivität: Wenn digitale Prozesse ineinandergreifen",
       "excerpt": "​​Digitale Anwendungen sollen Abläufe vereinfachen statt erschweren - ​Vernetzte Planung und...",
       "link": "https://www.shk-journal.de//news/default-a5c0c41ef1.html",
@@ -159,24 +177,6 @@
       "excerpt": "Ein bewegtes Jahr neigt sich dem Ende zu. Duka blickt dankbar auf viele schöne Momente und tolle...",
       "link": "https://www.shk-journal.de//news/duka-die-duschkabine-2026-ein-blick-zurueck.html",
       "date": 1798057140,
-      "dateStr": "23. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
-    },
-    {
-      "title": "i.GLUESYSTEMS: Scher-, Zug- oder Schälbeanspruchung: Warum die Belastungsrichtung für Klebeverbindungen entscheidend ist",
-      "excerpt": "Ein vergleichsweise leichter Handtuchhalter kann seine Befestigung stärker beanspruchen als ein...",
-      "link": "https://www.shk-journal.de//news/scher-zug-oder-schaelbeanspruchung-warum-die-belastungsrichtung-fuer-klebeverbindungen-entscheidend-ist.html",
-      "date": 1798057080,
-      "dateStr": "23. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Qio: Kesseltausch im Bestand mit mobilen Heizzentralen absichern",
-      "excerpt": "Mobile Übergangsversorgung für Heizung und Warmwasser während der Modernisierung",
-      "link": "https://www.shk-journal.de//news/default-079ea87f86.html",
-      "date": 1798057020,
       "dateStr": "23. Dez. 2026",
       "source": "SHK Journal",
       "category": "Heizung"
@@ -362,5 +362,5 @@
       "category": "Smart Home"
     }
   ],
-  "fetched": 1798199583
+  "fetched": 1798284182
 }
