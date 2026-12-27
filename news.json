@@ -2,6 +2,24 @@
   "ok": true,
   "articles": [
     {
+      "title": "World of Fireplaces 2027 lädt internationale Einkäufer ein und erweitert ihr Angebot für das Ofenbau- und SHK-Handwerk",
+      "excerpt": "Wenn die World of Fireplaces (WOF) vom 13. bis 15. April 2027 zum dritten Mal in Leipzig ihre Türen...",
+      "link": "https://www.shk-journal.de//news/world-of-fireplaces-2027-laedt-internationale-einkaeufer-ein-und-erweitert-ihr-angebot-fuer-das-ofenbau-und-shk-handwerk.html",
+      "date": 1798327980,
+      "dateStr": "27. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
+      "title": "SHK+E ESSEN 2028 macht den Nachmittag zum Messe-Highlight",
+      "excerpt": "Attraktives Preismodell belohnt frühzeitige Aussteller-Anmeldung",
+      "link": "https://www.shk-journal.de//news/default-2c0d729302.html",
+      "date": 1798326180,
+      "dateStr": "27. Dez. 2026",
+      "source": "SHK Journal",
+      "category": "Branche"
+    },
+    {
       "title": "Energiesparmesse 2027: Die SHK-Branche trifft sich in Wels",
       "excerpt": "Mehr Aussteller, mehr Themen und namhafte Hersteller, die nach längerer Pause wieder dabei sind:...",
       "link": "https://www.shk-journal.de//news/default-fd941e6cc7.html",
@@ -162,24 +180,6 @@
       "dateStr": "23. Dez. 2026",
       "source": "SHK Journal",
       "category": "Sanitär"
-    },
-    {
-      "title": "AlKö und AirClean wünschen frohe Weihnachten!",
-      "excerpt": "Zeit für Besinnlichkeit, ein herzliches Dankeschön und einen optimistischen Blick auf das neue Jahr.",
-      "link": "https://www.shk-journal.de//news/alkoe-und-airclean-wuenschen-frohe-weihnachten.html",
-      "date": 1798057200,
-      "dateStr": "23. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Aktuell"
-    },
-    {
-      "title": "Duka, die Duschkabine: 2026 - Ein Blick zurück",
-      "excerpt": "Ein bewegtes Jahr neigt sich dem Ende zu. Duka blickt dankbar auf viele schöne Momente und tolle...",
-      "link": "https://www.shk-journal.de//news/duka-die-duschkabine-2026-ein-blick-zurueck.html",
-      "date": 1798057140,
-      "dateStr": "23. Dez. 2026",
-      "source": "SHK Journal",
-      "category": "Heizung"
     },
     {
       "title": "Podcast: Messebesuch am Sams­tag oder unter der Woche?",
@@ -362,5 +362,5 @@
       "category": "Smart Home"
     }
   ],
-  "fetched": 1798284182
+  "fetched": 1798371068
 }
